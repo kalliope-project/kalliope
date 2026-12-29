@@ -43,7 +43,7 @@ kalliope install --git-url https://github.com/kalliope-project/kalliope_neuron_w
 Commands can be completed by the following options:
 
 ### -v or --version
-Display the current isntalled version of Kalliope.
+Display the current installed version of Kalliope.
 
 Example of use
 ```bash

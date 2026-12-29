@@ -13,8 +13,8 @@ Values are only returned by the neuron if the async mode is set to `False`.
 
 | Name       | Description                                                                                           | Type   | sample                        |
 |------------|-------------------------------------------------------------------------------------------------------|--------|-------------------------------|
-| output     | The shell output of the command if any. The command "date" will retun "Sun Oct 16 15:50:45 CEST 2016" | string | Sun Oct 16 15:50:45 CEST 2016 |
-| returncode | The returned code of the command. Return 0 if the command was succesfuly exectued, else 1             | int    | 0                             |
+| output     | The shell output of the command if any. The command "date" will return "Sun Oct 16 15:50:45 CEST 2016" | string | Sun Oct 16 15:50:45 CEST 2016 |
+| returncode | The returned code of the command. Return 0 if the command was successfully executed, else 1             | int    | 0                             |
 
 ## Synapses example
 

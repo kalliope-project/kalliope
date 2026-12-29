@@ -45,7 +45,7 @@ CLI syntax
 kalliope uninstall --neuron-name <neuron_name>
 kalliope uninstall --tts-name <tts_name>
 kalliope uninstall --trigger-name <trigger_name>
-kalliope uninstall --ignal-name <signal_name>
+kalliope uninstall --signal-name <signal_name>
 ```
 
 E.g:

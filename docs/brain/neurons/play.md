@@ -37,7 +37,7 @@ With a multiple choice list, Kalliope will pick one randomly:
           - "resources/files/jingle3.wav"
 ```
 
-Play a sound instead of saying somthing after being triggered (the signal has to be configured accordingly in settings.yml):
+Play a sound instead of saying something after being triggered (the signal has to be configured accordingly in settings.yml):
 
 
 ```yaml

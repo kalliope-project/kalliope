@@ -27,7 +27,7 @@ You are not limited by the exact sentence you put in your order. Kalliope uses t
 - "i say goodbye you say hello"
 - "whatever I say as long it contains say hello"
 
-You must pay attention to define the orders as precise as possible. As Kalliope is based on matching, if you define your orders in different synapses too similiary, Kalliope risks to trigger more actions that you were expecting. For example, if you define two different synapses as shown below:
+You must pay attention to define the orders as precisely as possible. As Kalliope is based on matching, if you define your orders too similarly in different synapses, Kalliope risks triggering more actions than you were expecting. For example, if you define two different synapses as shown below:
 ```yaml
 - name: "Say-hello"
   signals:
@@ -372,7 +372,7 @@ In this example, with a `strict` matching type, the synapse would be triggered i
 ## Notes
 
 > **Important note:** SST engines can misunderstand what you say, or translate your sentence into text containing some spelling mistakes.
-For example, if you say "Kalliope please do this", the SST engine can return "caliope please do this". So, to be sure that your speaking order will be correctly caught and executed, we recommend you to test your STT engine by using the [Kalliope GUI](../../cli.md) and check the returned text for the given order.
+For example, if you say "Kalliope please do this", the STT engine can return "caliope please do this". So, to be sure that your speaking order will be correctly caught and executed, we recommend you to test your STT engine by using the [Kalliope GUI](../../cli.md) and check the returned text for the given order.
 
 > **Important note:** STT engines don't know the context. Sometime they will return an unexpected word.
 For example, "the operation to perform is 2 minus 2" can return "two", "too", "to" or "2" in english.

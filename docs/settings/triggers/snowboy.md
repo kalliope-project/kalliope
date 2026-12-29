@@ -107,10 +107,10 @@ Here is the list of the umdl models, and the parameters that you have to use for
 
 * alexa.umdl: Universal model for the hotword "Alexa". Set `apply_frontend` to `True`.
 * snowboy.umdl: Universal model for the hotword "Snowboy". Set `apply_frontend` to `False`.
-* jarvis.umdl: Universal model for the hotword "Jarvis". It has two different models for the hotword Jarvis, so you have to use two sensitivites. Set `apply_frontend` to `True`.
+* jarvis.umdl: Universal model for the hotword "Jarvis". It has two different models for the hotword Jarvis, so you have to use two sensitivities. Set `apply_frontend` to `True`.
 * smart_mirror.umdl: Universal model for the hotword "Smart Mirror". Set `apply_frontend` to `False`.
 * subex.umdl: Universal model for the hotword "Subex". Set apply_frontend to true.
-* neoya.umdl: Universal model for the hotword "Neo ya". It has two different models for the hotword "Neo ya", so you have to use two sensitivites. Set `apply_frontend` to `True`.
+* neoya.umdl: Universal model for the hotword "Neo ya". It has two different models for the hotword "Neo ya", so you have to use two sensitivities. Set `apply_frontend` to `True`.
 * hey_extreme.umdl: Universal model for the hotword "Hey Extreme". Set `apply_frontend` to `True`.
 * computer.umdl: Universal model for the hotword "Computer". Set `apply_frontend` to `True`.
 * view_glass.umdl: Universal model for the hotword "View Glass". Set `apply_frontend` to `True`.

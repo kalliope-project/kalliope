@@ -129,7 +129,7 @@ class Uri(NeuronModule):
         try:
             self.content = json.loads(self.content.decode())
         except ValueError:
-            logger.debug(self.neuron_name + "cannot get a valid json from returned content")
+            logger.debug(self.neuron_name + " cannot get a valid json from returned content")
             pass
         self.text = r.text
         self.response_header = r.headers
@@ -147,10 +147,10 @@ class Uri(NeuronModule):
         if self.url is None:
             raise InvalidParameterException("Uri needs an url")
 
-        # headers can be null, but if provided it must be a list
+        # headers can be null, but if provided it must be a dict
         if self.headers is not None:
             if not isinstance(self.headers, dict):
-                raise InvalidParameterException("headers must be a list of key: value")
+                raise InvalidParameterException("headers must be a dict of key: value")
 
         # timeout in second must be an integer
         if self.timeout is not None:

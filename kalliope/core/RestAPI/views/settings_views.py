@@ -85,7 +85,7 @@ class SettingsView(Blueprint):
 
         # if no Order instance
         data = {
-            "error": "deaf status unknow"
+            "error": "deaf status unknown"
         }
         return jsonify(error=data), 400
 
@@ -141,7 +141,7 @@ class SettingsView(Blueprint):
 
         # if no Order instance
         data = {
-            "error": "mute status unknow"
+            "error": "mute status unknown"
         }
         return jsonify(error=data), 400
 
@@ -647,7 +647,7 @@ class SettingsView(Blueprint):
         Set the Kalliope Core variables value.
         Can be used with a dictionary of variables :
         curl -i -H "Content-Type: application/json" --user admin:secret  -X POST \
-        -d '{"variable1":"variables_value","variables_name2":"variables_value2"}' http://127.0.0.1:5000/settings/varaibles
+        -d '{"variable1":"variables_value","variables_name2":"variables_value2"}' http://127.0.0.1:5000/settings/variables
         """
 
         if not request.get_json():

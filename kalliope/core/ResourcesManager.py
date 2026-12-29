@@ -169,11 +169,11 @@ class ResourcesManager(object):
                 shutil.rmtree(target_path_to_delete + os.sep + module_name.lower())
                 Utils.print_success("Module %s deleted" % module_name.lower())
             except shutil.Error:
-                Utils.print_warning("The module %s doest not exist in the path %s" % (module_name.lower(),
+                Utils.print_warning("The module %s does not exist in the path %s" % (module_name.lower(),
                                                                                       target_path_to_delete))
             except OSError:
                 Utils.print_warning(
-                    "The module %s doest not exist in the path %s" % (module_name.lower(), target_path_to_delete))
+                    "The module %s does not exist in the path %s" % (module_name.lower(), target_path_to_delete))
 
     @staticmethod
     def is_settings_ok(resources, dna):
@@ -305,7 +305,7 @@ class ResourcesManager(object):
             return new_absolute_neuron_path
         except shutil.Error:
             # the folder already exist
-            Utils.print_warning("The module %s already exist in the path %s" % (name, target_folder))
+            Utils.print_warning("The module %s already exists in the path %s" % (name, target_folder))
             # remove the cloned repo
             logger.debug("[ResourcesManager] Deleting temp folder %s" % str(tmp_path))
             shutil.rmtree(tmp_path)

@@ -110,7 +110,7 @@ Starting REST API Listening port: 5000
 Waiting for trigger detection
 ```
 
-Then speak the hotwork out loud to wake up Kalliope (with the right pronunciation depending on your starter kit. "Kalliopé" in french, "Kalliopee" in English, etc..).
+Then speak the hotword out loud to wake up Kalliope (with the right pronunciation depending on your starter kit. "Kalliopé" in french, "Kalliopee" in English, etc..).
 If the trigger is successfully raised, you'll see "say something" into the console.
 ```bash
 Say something!
