@@ -61,7 +61,7 @@ class NeuronLauncher:
         try:
             instantiated_neuron = NeuronLauncher.launch_neuron(neuron)
         except Exception as e:
-            Utils.print_danger(f"ERROR: Fail to execute neuron '{neuron.name}'. "
+            Utils.print_danger(f"ERROR: Failed to execute neuron '{neuron.name}'. "
                                'e.message' ". -> Execution skipped, run with debug flag for more information")
             logger.debug(traceback.format_exc())
             return None
@@ -86,7 +86,7 @@ class NeuronLauncher:
                 loaded_parameters.update(settings.variables)
                 memory_dict = dict()
                 # add variables from the short term memory to the list of loaded parameters that can be used in a template
-                # the final dict is added into a key "kalliope_memory" to not override existing keys loaded form the order
+                # the final dict is added into a key "kalliope_memory" to not override existing keys loaded from the order
                 memory_dict["kalliope_memory"] = Cortex.get_memory()
                 loaded_parameters.update(memory_dict)
                 # check that the parameter to replace is available in the loaded_parameters dict

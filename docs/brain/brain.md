@@ -1,6 +1,6 @@
 # brain.yml
 
-The brain is a main component of Kalliope. It's a module that gives a configuration of your own personal assistant and, so, determines it's behavior and fonctionnalities.
+The brain is a main component of Kalliope. It's a module that gives a configuration of your own personal assistant and, so, determines its behavior and functionalities.
 
 Kalliope will look for the brain in the order bellow:
 

@@ -10,7 +10,7 @@ Interacts with HTTP and HTTPS web services.
 | data_from_file | NO       |         | E.g: /path/to/my/file.json                   | JSON data loaded from a file.                                             |
 | method         | NO       | GET     | GET, POST, DELETE, PUT, HEAD, PATCH, OPTIONS | The HTTP method of the request or response. It MUST be uppercase.         |
 | user           | NO       |         |                                              | username for the basic authentication.                                    |
-| password       | NO       |         |                                              | passwordfor the basic authentication.                                     |
+| password       | NO       |         |                                              | password for the basic authentication.                                    |
 | timeout        | NO       |         |                                              | The socket level timeout in seconds. Must be an integer without quotes    |
 
 
@@ -144,7 +144,7 @@ The title is {{ content.title }}
 
 The following template will make Kalliope say if the request has been made with success or not depending on the returned status code.
 ```jinja2
-{% if status_code==200 %}request complete{% else %}request failled{% endif %}
+{% if status_code==200 %}request complete{% else %}request failed{% endif %}
 ```
 
 ## Notes

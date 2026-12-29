@@ -2,7 +2,7 @@
 
 | Method | URL                               | Action                             |
 |:-------|:----------------------------------|:-----------------------------------|
-| GET    | /                                 | Get kaliope version                |
+| GET    | /                                 | Get kalliope version               |
 | GET    | /synapses                         | List synapses                      |
 | POST   | /synapses                         | Add a synapse to the brain         |
 | DELETE | /synapses                         | Delete a synapse by name           |

@@ -136,7 +136,7 @@ Get the input (microphone card):
 pactl list sources short
 ```
 
-Output example with a PS3 eye (which has a great Mircophone array for a cheap price) connected:
+Output example with a PS3 eye (which has a great microphone array for a cheap price) connected:
 ```bash
 0 alsa_output.platform-soc_audio.analog-mono.monitor  module-alsa-card.c  s16le 1ch 44100Hz SUSPENDED
 1 alsa_input.usb-OmniVision_Technologies__Inc._USB_Camera-B4.09.24.1-01.multichannel-input  module-alsa-card.c  s16le 4ch 16000Hz SUSPENDED

@@ -21,7 +21,7 @@ class DnaLoader(object):
         """
         self.file_path = file_path
         if self.file_path is None:
-            raise InvalidDNAException("[DnaLoader] You must set a file file")
+            raise InvalidDNAException("[DnaLoader] You must set a file")
 
         self.yaml_config = YAMLLoader.get_config(self.file_path)
         self.dna = self._load_dna()
@@ -43,7 +43,7 @@ class DnaLoader(object):
 
     def _load_dna(self):
         """
-        retur a DNA object from a loaded yaml file
+        return a DNA object from a loaded yaml file
         :return:
         """
         new_dna = None
@@ -66,11 +66,11 @@ class DnaLoader(object):
         """
         success_loading = True
         if "name" not in dna_file:
-            Utils.print_danger("The DNA of does not contains a \"name\" tag")
+            Utils.print_danger("The DNA does not contain a \"name\" tag")
             success_loading = False
 
         if "type" not in dna_file:
-            Utils.print_danger("The DNA of does not contains a \"type\" tag")
+            Utils.print_danger("The DNA does not contain a \"type\" tag")
             success_loading = False
 
         else:
@@ -81,7 +81,7 @@ class DnaLoader(object):
                 success_loading = False
 
         if "kalliope_supported_version" not in dna_file:
-            Utils.print_danger("The DNA of does not contains a \"kalliope_supported_version\" tag")
+            Utils.print_danger("The DNA does not contain a \"kalliope_supported_version\" tag")
             success_loading = False
         else:
             # kalliope_supported_version must be a non empty list

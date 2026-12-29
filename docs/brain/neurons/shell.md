@@ -15,8 +15,8 @@ Values are only returned by the neuron if the async mode is set to `False`.
 
 | Name       | Description                                                                                           | Type   | sample                        |
 |------------|-------------------------------------------------------------------------------------------------------|--------|-------------------------------|
-| output     | The shell output of the command if any. The command "date" will retun "Sun Oct 16 15:50:45 CEST 2016" | string | Sun Oct 16 15:50:45 CEST 2016 |
-| returncode | The returned code of the command. Return 0 if the command was succesfuly exectued, else 1             | int    | 0                             |
+| output     | The shell output of the command if any. The command "date" will return "Sun Oct 16 15:50:45 CEST 2016" | string | Sun Oct 16 15:50:45 CEST 2016 |
+| returncode | The returned code of the command. Return 0 if the command was successfully executed, else 1             | int    | 0                             |
 
 
 ## Synapses example
@@ -42,7 +42,7 @@ wait for the result unless the mplayer process is killed. So we add `async` flag
           cmd: "mplayer http://192.99.17.12:6410/"
           async: True
       - say:
-          message: "web radio lanched"
+          message: "web radio launched"
 ```
 >**Note:** If the parameter `async` is set to True, the neuron will not return any values.
 
@@ -105,7 +105,7 @@ Template `remove_file.j2` used in the remove file example remove_file.j2
 {% if returncode == 0 %}
     The command succeeded
 {% else %}
-    The command failled
+    The command failed
 {% endif %}
 ```
 

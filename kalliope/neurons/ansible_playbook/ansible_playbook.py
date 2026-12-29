@@ -46,7 +46,7 @@ class Ansible_playbook(NeuronModule):
                 try:
                     playbooks = yaml.full_load(stream)
                 except yaml.YAMLError as exc:
-                    logger.debug("Ansibe playbook error: {}".format(exc))
+                    logger.debug("Ansible playbook error: {}".format(exc))
 
             if playbooks is not None:
                 # force usage of python 3 interpreter

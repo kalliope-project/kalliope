@@ -117,7 +117,7 @@ class Mqtt_publisher(NeuronModule):
                 print("[mqtt_publisher] Invalid protocol value, fallback to MQTTv311")
                 self.protocol = "MQTTv311"
 
-        # if the user set a certfile, the key and ca cert must be set to
+        # if the user set a certfile, the key and ca cert must be set too
         if self.certfile is not None and self.keyfile is None:
             print("[mqtt_publisher] ERROR: keyfile must be set when using certfile")
             return False
